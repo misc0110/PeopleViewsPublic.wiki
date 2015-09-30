@@ -17,14 +17,14 @@ API requests are HTTP POST requests and the message format is JSON.
 
 To play around with the API and test requests, the Chrome extension [[Advanced REST Client|https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo]] can be used ([[Screenshot|images/advanced_rest_client.png]]). 
 
-=== General ===
-
 === Register / Login ===
 * [[API_login|login]] (Login user)
 * [[API_logout|logout]] (Logout user)
 * [[API_loginState|loginState]] (Get login status of current user)
 * [[API_auth|auth]] (Login using OAuth (SSO))
 * [[API_register|register]] (Register a new user)
+* [[API_requestPasswordReset|requestPasswordReset]] (Request a password reset)
+* [[API_resetPassword|resetPassword]] (Reset a password using a reset code)
 
 === Notifications ===
 
@@ -59,6 +59,8 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 * [[API_userprofile|userprofile]] (Retrieves the current users' profile)
 * [[API_saveProfile|saveProfile]] (Saves the current users' profile)
 * [[API_ignoredRecsList|ignoredRecsList]] (Retrieves the list of all recommenders that are on the blacklist of the current user)
+* [[API_getRanking|getRanking]] (Retrieves the PeopleViews rank for current user)
+* [[API_getPVPointsHistory|getPVPointsHistory]] (Retrieves a list of the last actions awarded with PeopleViews points)
 
 === Microtasks ===
 * [[API_getMicrotask|getMicrotask]] (Retrieves a microtask)
@@ -87,3 +89,10 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 * [[API_deleteAd|deleteAd]] (Remove a saved ad)
 
 === Filter ===
+* [[API_saveFilter|saveFilter]] (Saves a recommendation filter)
+* [[API_deleteFilter|deleteFilter]] (Deletes a given recommendation filter)
+* [[API_getFilter|getFilter]] (Retrieves a list of all recommendation filters for the current user)
+
+=== Uncategorized ===
+* [[API_saveHeatmap|saveHeatmap]] (Saves a heatmap of the users' clicks)
+
