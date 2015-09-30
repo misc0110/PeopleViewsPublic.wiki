@@ -1,0 +1,5 @@
+= Overview =
+The localization is done completely on the client side. The website uses [https://github.com/SlexAxton/messageformat.js/ messageformat.js] for this. See the GitHub page for format details.
+The default locale dictionary (en) can be found in <code>locale/en.js</code>. 
+
+Every locale file has a plural rule and a dictionary.

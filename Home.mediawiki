@@ -1,0 +1,9 @@
+__NOTOC__
+= Welcome to the PeopleViewsPublic wiki! =
+
+Here you can find information about the API.
+
+== Overview ==
+* [[Communication|Communication Server - Client]]
+* [[Logo|Logo]]
+* [[Localization|Localization]]
