@@ -1,1 +1,1 @@
-Every image inside the PeopleViews system is represented as an image ID. To get the image data of an image ID (e.g. for embedding it inside a HTML page), use the URL ```https://peopleviews.ist.tugraz.at:8080/image?id=<image ID>```
+Every image inside the PeopleViews system is represented as an image ID. To get the image data of an image ID (e.g. for displaying it in an HTML page), use the URL ```https://peopleviews.ist.tugraz.at:8080/image?id=<image ID>```
