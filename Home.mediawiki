@@ -23,12 +23,36 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 * [[API_login|login]] (Login user)
 * [[API_logout|logout]] (Logout user)
 * [[API_loginState|loginState]] (Get login status of current user)
+* [[API_auth|auth]] (Login using OAuth (SSO))
+* [[API_register|register]] (Register a new user)
+
+=== Notifications ===
+
+* [[API_setNotifyLastSeen|setNotifyLastSeen]] (Set the last seen timestamp of a user)
+* [[API_getNotifications|getNotifications]] (Retrieves the notifications of the user)
+* [[API_deleteNotification|deleteNotification]] (Deletes a specific notification)
 
 === Item ===
 
+* [[API_addAndEditItem|addAndEditItem]] (Adds or edits a item)
+* [[API_myItems|myItems]] (Retrieves a list of the current user's items)
+* [[API_getItem|getItem]] (Retrieves all the information of an item)
+* [[API_getSupportValues|getSupportValues]] (Retrieves the support values of a given item)
+* [[API_itemGetSimilar|itemGetSimilar]] (Get a list of items similar to the given one)
+
 === Recommender ===
 
+* [[API_addRecommender|addRecommender]] (Adds or edits a recommender)
+* [[API_getRecommender|getRecommender]] (Retrieves all the information of an item)
+* [[API_myRecommender|myRecommender]] (Retrieves a list of the current user's recommenders)
+
+* [[API_addOwnerToRecommender|addOwnerToRecommender]] (Adds an user to the owner list of the given recommender)
+* [[API_addExpertToRecommender|addExpertToRecommender]] (Adds an user to the expert list of the given recommender)
+* [[API_removeOwnerFromRecommender|removeOwnerFromRecommender]] (Removes a given user from the owner list of the given recommender)
+
+
 === User ===
+* [[API_userList|userList]] (Retrieves a list with all users in the system)
 
 === Microtasks ===
 
