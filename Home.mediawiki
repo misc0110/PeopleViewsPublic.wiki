@@ -66,11 +66,24 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 * [[API_saveMicroTask|saveMicroTask]] (Save the result of a microtask)
 
 === Game ===
+* [[API_getGame1|getGame1]] (Starts a new game of type 1)
+* [[API_nextQuestion|nextQuestion]] (Retrieves the next question for the current game)
+* [[API_summary|summary]] (Generates the summary of the current game)
+
+=== Evaluations ===
+* [[API_saveEvaluation|saveEvaluation]] (Evaluate an item)
+* [[API_getExistingEvaluations|getExistingEvaluations]] (Retrieves all evaluations for the given item)
 
 === Recommendations ===
+* [[API_getRecommendations|getRecommendations]] (Get recommendations using the given filters)
 
 === Search ===
+* [[API_search|search]] (Search for items)
 
 === Advertisement ===
+* [[API_getAd|getAd]] (Retrieves an ad)
+* [[API_getAllAds|getAllAds]] (Retrieves a list of all ads)
+* [[API_saveAd|saveAd]] (Save an ad)
+* [[API_deleteAd|deleteAd]] (Remove a saved ad)
 
 === Filter ===
