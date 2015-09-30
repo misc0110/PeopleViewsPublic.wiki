@@ -1,0 +1,54 @@
+* '''Type:''' auth
+* '''Description:''' Logs in a user using Facebook or Google SSO (OAuth).
+* '''Authentication level:''' none
+* '''Parameters:'''
+{|
+! Name 
+! Type 
+! Values 
+! Description 
+! Optional 
+|-
+| provider
+| enum
+| <code>facebook</code>, <code>google</code>
+| The OAuth provider
+| no 
+|-
+| accessToken
+| String
+| Access token
+| The access token returned by Google/Facebook OAuth login
+| no
+|-
+| os
+| String
+| Operating system
+| The users' operating system
+| yes
+|-
+| browser
+| String
+| Browser name
+| The users' browser name
+| yes
+|-
+| browserVersion
+| String
+| Browser version
+| The version of the users' browser
+| yes
+|-
+|}
+* '''Response success:''' <code>true</code> if the login was successful, <code>false</code> otherwise
+* '''Response model:''' The same as [[API_login|login]].
+* '''Example''': 
+<code>
+{
+ "type": "auth",
+ "content" : {
+   "provider": "google",
+   "accessToken": "123456789abcdef"
+ }
+}
+</code>
