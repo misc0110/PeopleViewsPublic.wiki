@@ -19,9 +19,9 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 === General ===
 
 === Register / Login ===
-* [[API_login|login (Login user)]]
-* [[API_logout|logout (Logout user)]]
-* [[API_loginState|loginState (Get login status of current user)]]
+* [[API_login|login]] (Login user)
+* [[API_logout|logout]] (Logout user)
+* [[API_loginState|loginState]] (Get login status of current user)
 
 === Item ===
 
