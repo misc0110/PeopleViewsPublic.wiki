@@ -11,6 +11,9 @@ Here you can find information about the API.
 
 == API ==
 
+The API URL is the same as the website: [[https://peopleviews.ist.tugraz.at:8080/]]. The API can only be accessed using HTTPS, the root certificate can be found [[here]] (as the certificate is self signed at the moment).
+API requests are HTTP POST requests and the message format is JSON. To play around with the API and test requests, the Chrome extension [[https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo|Advanced REST Client]] can be used. 
+
 === General ===
 
 === Register / Login ===
