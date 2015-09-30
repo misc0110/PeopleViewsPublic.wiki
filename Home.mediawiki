@@ -61,6 +61,9 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 * [[API_ignoredRecsList|ignoredRecsList]] (Retrieves the list of all recommenders that are on the blacklist of the current user)
 
 === Microtasks ===
+* [[API_getMicrotask|getMicrotask]] (Retrieves a microtask)
+* [[API_setSkipped|setSkipped]] (Mark a microtask as skipped)
+* [[API_saveMicroTask|saveMicroTask]] (Save the result of a microtask)
 
 === Game ===
 
