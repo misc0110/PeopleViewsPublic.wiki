@@ -22,7 +22,7 @@
 | no
 |-
 |}
-* '''Response success:''' ``true`` if the login was successful, ``false`` otherwise
+* '''Response success:''' <code>true</code> if the login was successful, <code>false</code> otherwise
 * '''Response model:'''
 {|
 ! Name 
@@ -51,7 +51,7 @@
 |-
 | userType
 | enum
-| ``null``, ``ADMIN``
+| <code>null</code>, <code>ADMIN</code>
 | The user type, normal user are ``null``, adminstrators are ``ADMIN``. 
 | no
 |-
