@@ -3,7 +3,7 @@
 * '''Authentication level:''' logged-in
 * '''Parameters:''' none
 * '''Response success:''' <code>true</code> if the user is logged in, <code>false</code> otherwise
-* '''Response model:''': same as in [[API_login|login]].
+* '''Response model:''': same as in [[login|API_login]].
 * '''Example''': 
 <code>
 {
