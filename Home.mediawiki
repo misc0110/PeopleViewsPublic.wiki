@@ -8,6 +8,7 @@ Here you can find information about the API.
 * [[Logo|Logo]]
 * [[Localization|Localization]]
 * [[Session|User Session]]
+* [[Image IDs|Image IDs]]
 
 == API ==
 
