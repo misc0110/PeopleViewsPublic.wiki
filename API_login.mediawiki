@@ -22,7 +22,8 @@
 | no
 |-
 |}
-* '''Response'''
+* '''Response success:''' ``true`` if the login was successful, ``false`` otherwise
+* '''Response model:'''
 {|
 ! Name 
 ! Type 
