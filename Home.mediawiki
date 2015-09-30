@@ -7,3 +7,32 @@ Here you can find information about the API.
 * [[Communication|Communication Server - Client]]
 * [[Logo|Logo]]
 * [[Localization|Localization]]
+* [[Session|User Session]]
+
+== API ==
+
+=== General ===
+
+=== Register / Login ===
+ [[API_login|login (Login user)]]
+ [[API_logout|logout (Logout user)]]
+ [[API_loginState|loginState (Get login status of current user)]]
+
+=== Item ===
+
+=== Recommender ===
+
+=== User ===
+
+=== Microtasks ===
+
+=== Game ===
+
+=== Recommendations ===
+
+=== Search ===
+
+=== Advertisement ===
+
+=== Filter ===
+
