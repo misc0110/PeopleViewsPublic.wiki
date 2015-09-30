@@ -1,5 +1,5 @@
 * '''Type:''' login
-* '''Description:''' Logs in a user that is registered as PeopleViews user. Not used for SSO (OAuth).
+* '''Description:''' Logs in a user that is registered as PeopleViews user. Not used for SSO (OAuth), see [[API_auth|auth]] for this.
 * '''Authentication level:''' none
 * '''Parameters:'''
 {|
