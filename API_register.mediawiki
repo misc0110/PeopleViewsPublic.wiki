@@ -29,7 +29,7 @@
 |-
 |}
 * '''Response success:''' <code>true</code> if the registration was successful, <code>false</code> otherwise
-* '''Response model:''': the same as [[API_login|login]].
+* '''Response model:''' the same as [[API_login|login]].
 * '''Example''': 
 <code>
 {
