@@ -35,7 +35,7 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 === Item ===
 
 * [[API_addAndEditItem|addAndEditItem]] (Adds or edits a item)
-* [[API_myItems|myItems]] (Retrieves a list of the current user's items)
+* [[API_myItems|myItems]] (Retrieves a list of the current users' items)
 * [[API_getItem|getItem]] (Retrieves all the information of an item)
 * [[API_getSupportValues|getSupportValues]] (Retrieves the support values of a given item)
 * [[API_itemGetSimilar|itemGetSimilar]] (Get a list of items similar to the given one)
