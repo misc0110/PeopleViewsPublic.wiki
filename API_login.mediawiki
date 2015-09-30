@@ -1,5 +1,6 @@
 * '''Type:''' login
 * '''Description:''' Logs in a user that is registered as PeopleViews user. Not used for SSO (OAuth).
+* '''Authentication level:''' none
 * '''Parameters:'''
 {|
 ! Name 
@@ -21,6 +22,59 @@
 | no
 |-
 |}
+* '''Response'''
+{|
+! Name 
+! Type 
+! Values 
+! Description 
+! Optional 
+|-
+| id
+| Long
+| user id
+| The user's internal id.
+| no
+|-
+| username
+| String
+| username
+| The user's username
+| no
+|-
+| email
+| String
+| email address
+| The user's email address
+| no
+|-
+| userType
+| enum
+| ``null``, ``ADMIN``
+| The user type, normal user are ``null``, adminstrators are ``ADMIN``. 
+| no
+|-
+| imageId
+| Long
+| Avatar image ID
+| The image ID of the user's avatar. For details about image IDs, see [[Image IDs]].
+| no
+|-
+| overallPvPoints
+| Double
+| PeopleViews points
+| The user's total sum of PeopleViews Points
+| no
+|-
+| pvRanking
+| Integer[10]
+| PeopleViews ranking
+| The user's rank in the system of the last 10 days
+| no
+|-
+|}
+
+
 * '''Example''': 
 <code>
 {
