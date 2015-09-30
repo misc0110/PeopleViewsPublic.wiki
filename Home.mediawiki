@@ -52,9 +52,13 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 * [[API_getRecommenderUserDetail|getRecommenderUserDetail]] (Retrieves the owner and expert information of the given recommender)
 * [[API_getRecommenderHotlist|getRecommenderHotlist]] (Retrieves a list of currently most active recommenders)
 * [[API_isRecommenderEditable|isRecommenderEditable]] (Returns whether the given recommender is editable by the current user)
+* [[API_getUserRecommenderDetail|getUserRecommenderDetail]] (Returns infos about this recommender for the current user, e.g. PeopleViews points in this recommender)
 
 === User ===
-* [[API_userList|userList]] (Retrieves a list with all users in the system)
+* [[API_userList|userList]] (Retrieves a list with all users of the system)
+* [[API_userprofile|userprofile]] (Retrieves the current users' profile)
+* [[API_saveProfile|saveProfile]] (Saves the current users' profile)
+* [[API_ignoredRecsList|ignoredRecsList]] (Retrieves the list of all recommenders that are on the blacklist of the current user)
 
 === Microtasks ===
 
@@ -67,4 +71,3 @@ To play around with the API and test requests, the Chrome extension [[Advanced R
 === Advertisement ===
 
 === Filter ===
-
