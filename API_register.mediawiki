@@ -1,0 +1,43 @@
+* '''Type:''' register
+* '''Description:''' Registers a new user. Not used for SSO (OAuth), see [[API_auth|auth]] for this.
+* '''Authentication level:''' none
+* '''Parameters:'''
+{|
+! Name 
+! Type 
+! Values 
+! Description 
+! Optional 
+|-
+| username
+| String
+| username
+| The new user's username.
+| no 
+|-
+| password
+| String
+| password
+| The new user's password in plaintext
+| no
+|-
+| email
+| String
+| email address
+| The new user's email address. Will be used to send the activation code.
+| no
+|-
+|}
+* '''Response success:''' <code>true</code> if the registration was successful, <code>false</code> otherwise
+* '''Response model:''': the same as [[API_login|login]].
+* '''Example''': 
+<code>
+{
+ "type": "register",
+ "content" : {
+   "username": "test",
+   "password": "tester",
+   "email": "test@test.test"
+ }
+}
+</code>
