@@ -1,0 +1,14 @@
+* '''Type:''' logout
+* '''Description:''' Logs out the current user.
+* '''Authentication level:''' authenticated user
+* '''Parameters:''' none
+* '''Response success:''' always <code>true</code>
+* '''Response model:''' null
+
+* '''Example''': 
+<code>
+{
+ "type": "logout",
+ "content" : {}
+}
+</code>
