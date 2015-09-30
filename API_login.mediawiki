@@ -52,7 +52,7 @@
 | userType
 | enum
 | <code>null</code>, <code>ADMIN</code>
-| The user type, normal user are ``null``, adminstrators are ``ADMIN``. 
+| The user type, normal user are <code>null</code>, adminstrators are <code>ADMIN</code>. 
 | no
 |-
 | imageId
