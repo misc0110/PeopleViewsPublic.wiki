@@ -30,13 +30,13 @@ Product Attributes are modeled as ProductAttributeDefinitions and ProductAttribu
 |-
 | attributeType
 | AttributeType
-| 
+| <code>ENUM</code>, <code>NUMBER</code>, <code>TEXT</code>
 | 
 | no
 |-
 | similarityMeasureType
 | SimilarityMeasureType
-| 
+| <code>EIB</code>, <code>NIB</code>, <code>MIB</code>, <code>LIB</code>
 | 
 | no
 |-
