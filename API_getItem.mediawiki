@@ -56,7 +56,7 @@
 |-
 | imageId
 | Long
-| [[Image ID|ImageIDs]]
+| [[Image IDs|Image ID]]
 | The image ID of the items image
 | no
 |-
