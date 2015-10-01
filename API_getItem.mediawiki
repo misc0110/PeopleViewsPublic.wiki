@@ -1,0 +1,50 @@
+* '''Type:''' getItem
+* '''Description:''' Retrieves all the information for the given item. The item is specified by its ID.
+* '''Authentication level:''' none
+* '''Parameters:'''
+{|
+! Name 
+! Type 
+! Values 
+! Description 
+! Optional 
+|-
+| itemId
+| Long
+| ID of item
+| The ID of the item to retrieve.
+| no 
+|}
+* '''Response success:''' <code>true</code> if the item exists, <code>false</code> otherwise
+* '''Response model:'''
+{|
+! Name 
+! Type 
+! Values 
+! Description 
+! Optional 
+|-
+| id
+| Long
+| user id
+| The user's internal id.
+| no
+|-
+| link
+| String
+| Item URL
+| The URL that was entered for this item (not the internal URL)
+| no
+|-
+|}
+
+
+* '''Example''': 
+<code>
+{
+ "type": "getItem",
+ "content" : {
+   "itemId": 1
+ }
+}
+</code>
