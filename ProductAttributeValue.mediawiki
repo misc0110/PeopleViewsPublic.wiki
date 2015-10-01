@@ -67,3 +67,29 @@ Product Attributes are modeled as ProductAttributeDefinitions and ProductAttribu
 |}
 
 == Product Attribute Value ==
+{|
+! Name 
+! Type 
+! Values 
+! Description 
+! Optional 
+|-
+| id
+| Long
+| 
+| 
+| no 
+|-
+| value
+| String
+| 
+| 
+| no
+|-
+| productAttributeDefinition
+| ProductAttributeDefinition
+| 
+| 
+| no
+|-
+|}
