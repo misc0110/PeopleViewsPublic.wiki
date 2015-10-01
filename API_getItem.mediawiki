@@ -86,8 +86,8 @@
 |-
 | productAttributeValues
 | [[ProductAttributeValue|ProductAttributeValue]] Array
-| list of all ProductAttributeValues
-| A list with all ProductAttributeValues including ProductAttributeDefinitions
+| list of all Product Attribute values
+| A list with all Product Attribute values including Product Attribute definitions
 | no
 |-
 |}
