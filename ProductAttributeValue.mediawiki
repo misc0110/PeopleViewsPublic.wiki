@@ -3,5 +3,67 @@ A Product Attribute describes a hard fact of an item and is defined by the user 
 Product Attributes are modeled as ProductAttributeDefinitions and ProductAttributeValues, where the definition defines the possible values, similarity metrics, etc and the value models the actual value.
 
 == Product Attribute Definition ==
+{|
+! Name 
+! Type 
+! Values 
+! Description 
+! Optional 
+|-
+| id
+| Long
+| 
+| 
+| no 
+|-
+| name
+| String
+| 
+| 
+| no
+|-
+| question
+| String
+| 
+| 
+| no
+|-
+| attributeType
+| AttributeType
+| 
+| 
+| no
+|-
+| similarityMeasureType
+| SimilarityMeasureType
+| 
+| 
+| no
+|-
+| enumValues
+| String
+| 
+| 
+| no
+|-
+| filterRelevant
+| Boolean
+| 
+| 
+| no
+|-
+| minNumericValue
+| Double
+| 
+| 
+| no
+|-
+| maxNumericValue
+| Double
+| 
+| 
+| no
+|-
+|}
 
 == Product Attribute Value ==
