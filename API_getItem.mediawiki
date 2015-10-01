@@ -84,6 +84,12 @@
 | This is only used for recommendations
 | no
 |-
+| productAttributeValues
+| [[ProductAttributeValue|ProductAttributeValue]] Array
+| list of all ProductAttributeValues
+| A list with all ProductAttributeValues including ProductAttributeDefinitions
+| no
+|-
 |}
 
 
