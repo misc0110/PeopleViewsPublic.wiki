@@ -32,8 +32,56 @@
 |-
 | link
 | String
-| Item URL
+| URL
 | The URL that was entered for this item (not the internal URL)
+| no
+|-
+| tags
+| String
+| Comma separated values
+| The tags for the item (as entered by the user)
+| no
+|-
+| published
+| Boolean
+| true / false
+| <code>true</code> if the item is published, <code>false</code> otherwise.
+| no
+|-
+| name
+| String
+| item name
+| The name of the item
+| no
+|-
+| imageId
+| Long
+| [[Image ID|ImageIDs]]
+| The image ID of the items image
+| no
+|-
+| description
+| String
+| Description
+| The description of the item
+| no
+|-
+| recommender
+| Long
+| recommender ID
+| The recommender ID to which this item belongs
+| no
+|-
+| editable
+| Boolean
+| true / false
+| Whether the current user is allowed to edit this item
+| no
+|-
+| reason
+| String
+| <code>null</code>
+| This is only used for recommendations
 | no
 |-
 |}
